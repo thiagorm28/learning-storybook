@@ -1,0 +1,199 @@
+/* ============================
+   BASE CONTAINER
+============================ */
+.storybook-leaderboard-table {
+  padding: 24px;
+  background: #f7f7f7;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+  font-family: "Inter", sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Toggle Button */
+.dark-toggle-btn {
+  margin-bottom: 16px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.dark-toggle-btn:hover {
+  background: #333;
+  transform: scale(1.03);
+}
+
+/* ============================
+   TABLE BASE
+============================ */
+.storybook-leaderboard-table table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.storybook-leaderboard-table th {
+  background: #222;
+  color: #fff;
+  padding: 14px 12px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.storybook-leaderboard-table td {
+  padding: 12px;
+  text-align: center;
+  font-size: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* zebra lines */
+.storybook-leaderboard-table tbody tr {
+  background: #fff;
+  transition: background 0.2s ease;
+}
+
+.storybook-leaderboard-table tbody tr:nth-child(even) {
+  background: #f1f1f1;
+}
+
+.storybook-leaderboard-table tbody tr:hover {
+  background: #e8e8e8;
+}
+
+/* Team name left aligned */
+.team-name {
+  font-weight: 600;
+  text-align: left;
+  padding-left: 16px;
+}
+
+/* Total score highlight */
+.total-score {
+  font-weight: 700;
+  background: #d5f5d5;
+  color: #0b6400;
+  border-radius: 6px;
+}
+
+/* ============================
+   RANKING COLORS (#1, #2, #3)
+============================ */
+.rank-col {
+  font-weight: bold;
+}
+
+.rank-1 {
+  background: #fff4c2 !important;
+}
+
+.rank-2 {
+  background: #e0e0e0 !important;
+}
+
+.rank-3 {
+  background: #ffd8b0 !important;
+}
+
+/* Hover override so colors stay */
+.rank-1:hover {
+  background: #ffe99a !important;
+}
+.rank-2:hover {
+  background: #d5d5d5 !important;
+}
+.rank-3:hover {
+  background: #ffc89a !important;
+}
+
+/* ============================
+   DARK MODE MANUAL
+   Ativado quando o <header> tem classe .dark
+============================ */
+header.dark .storybook-leaderboard-table {
+  background: #1a1a1a;
+  color: #eaeaea;
+  box-shadow: 0 0 0 1px #333;
+}
+
+/* toggle button no dark */
+header.dark .dark-toggle-btn {
+  background: #eee;
+  color: #000;
+}
+header.dark .dark-toggle-btn:hover {
+  background: #ddd;
+}
+
+/* table */
+header.dark .storybook-leaderboard-table th {
+  background: #000;
+  color: #fff;
+}
+
+header.dark .storybook-leaderboard-table tbody tr {
+  background: #111;
+  color: #e0e0e0;
+}
+
+header.dark .storybook-leaderboard-table tbody tr:nth-child(even) {
+  background: #181818;
+}
+
+header.dark .storybook-leaderboard-table tbody tr:hover {
+  background: #222;
+}
+
+header.dark .storybook-leaderboard-table td {
+  border-bottom: 1px solid #333;
+}
+
+/* Dark mode for ranking */
+header.dark .rank-1 {
+  background: #5a4600 !important;
+}
+header.dark .rank-2 {
+  background: #3d3d3d !important;
+}
+header.dark .rank-3 {
+  background: #5a2f00 !important;
+}
+
+header.dark .rank-1:hover {
+  background: #715600 !important;
+}
+header.dark .rank-2:hover {
+  background: #555 !important;
+}
+header.dark .rank-3:hover {
+  background: #6a3900 !important;
+}
+
+/* Total no dark */
+header.dark .total-score {
+  background: #113d1f;
+  color: #7cff98;
+}
+
+/* ============================
+   RESPONSIVO
+============================ */
+@media (max-width: 600px) {
+  .storybook-leaderboard-table {
+    padding: 12px;
+  }
+
+  .storybook-leaderboard-table th,
+  .storybook-leaderboard-table td {
+    padding: 10px 8px;
+    font-size: 14px;
+  }
+}
